@@ -1,4 +1,4 @@
-package com.multibank.multibank_api.application.mappers;
+package com.multibank.multibank_api.adapters.mappers;
 
 public interface ResponseMapper<T, U> {
 

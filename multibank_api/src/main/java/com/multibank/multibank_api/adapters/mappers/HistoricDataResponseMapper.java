@@ -1,4 +1,4 @@
-package com.multibank.multibank_api.application.mappers;
+package com.multibank.multibank_api.adapters.mappers;
 
 import com.multibank.multibank_api.application.models.HistoricDataResponse;
 import com.multibank.multibank_api.domain.model.HistoricDataResponseModel;
